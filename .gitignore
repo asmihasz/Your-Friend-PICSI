@@ -1,0 +1,10 @@
+# Ren'Py compiled files and local saves
+*.rpyc
+*.rpymc
+*.rpyb
+saves/
+cache/
+log.txt
+traceback.txt
+errors.txt
+.DS_Store
