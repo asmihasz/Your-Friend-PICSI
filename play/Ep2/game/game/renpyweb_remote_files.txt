@@ -1,0 +1,44 @@
+audio/click.mp3
+music -
+audio/ding.mp3
+music -
+audio/music.mp3
+music -
+audio/pencil.mp3
+music -
+audio/typing.mp3
+music -
+images/bg table.png
+image 1920,1080
+images/boy3 (1).png
+image 270,355
+images/boy4.png
+image 1414,2000
+images/confusedboy.png
+image 1414,2000
+images/confusedboy2.png
+image 1414,2000
+images/girl2.png
+image 1414,2000
+images/girl3 (1).png
+image 234,373
+images/girl5.jpg
+image 236,314
+images/girl5.png
+image 1414,2000
+images/girl6.png
+image 1414,2000
+images/happyboy.png
+image 1414,2000
+images/happygirl.png
+image 1414,2000
+images/loop.ogv
+video -
+images/madboy2.png
+image 1414,2000
+images/picsi.PNG
+image 2048,2048
+images/sadboy.png
+image 1414,2000
+images/teacher1.png
+image 1920,1080
